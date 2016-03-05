@@ -38,7 +38,7 @@ modulr/
 ####Model
 You need create model file "hello.js" in `modulr/api/api/models/`
 
-```
+```js
 // modulr/api/api/models/hello.js
 
 var _ = require('lodash');
