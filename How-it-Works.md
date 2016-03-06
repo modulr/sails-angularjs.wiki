@@ -65,7 +65,7 @@ See more in [Sails models](http://sailsjs.org/documentation/concepts/models-and-
 ###Controller
 You need create controllers file "helloController.js" in modulr/api/api/controllers/
 
-```
+```js
 // modulr/api/api/controllers/helloController.js
 
 module.exports = {
@@ -101,7 +101,7 @@ You need create folder "helloWorld/" into `modulr/app/modules/`
 
 Before create main file "hello.js" in `modulr/app/modules/helloWorld/`
 
-```
+```js
 // modulr/app/modules/helloWorld/hello.js
 
 (function(){
@@ -129,7 +129,7 @@ You need create folder "controllers/" into `modulr/app/modules/helloWorld/`
 
 You need create controller file "helloController.js" in `modulr/app/modules/helloWorld/controllers/`
 
-```
+```js
 // modulr/app/modules/helloWorld/controllers/helloController.js
 
 (function(){
@@ -155,7 +155,7 @@ You need create folder "views/" into `modulr/app/modules/helloWorld/`
 
 You need create view file "hello.html" in `modulr/app/modules/helloWorld/views/`
 
-```
+```html
 // modulr/app/modules/helloWorld/views/hello.html
 
 <div class="page">
