@@ -5,4 +5,9 @@ modulr/
       ├── controllers/
       └── models/
 └── app/  ->  is Frontend (SPA) with Angularjs
+   └── modules/
+      └── helloWorld/
+         ├── controllers/
+         ├── views/
+         └── main.js
 ```
