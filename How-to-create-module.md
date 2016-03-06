@@ -13,18 +13,6 @@
 
 ###Backend
 
-####Estructure
-
-```
-modulr/
-├── api/
-   └── api/
-      ├── controllers/
-      └── models/
-└── app/
-
-```
-
 ####Model
 You need create model file "hello.js" in `modulr/api/api/models/`
 
@@ -72,19 +60,6 @@ See more in [Sails controllers](http://sailsjs.org/documentation/concepts/contro
 
 
 ###Frontend
-
-####Estructure
-
-```
-modulr/
-├── api/
-└── app/
-   └── modules/
-      └── helloWorld/
-         ├── controllers/
-         ├── views/
-         └── main.js
-```
 
 ####Main
 You need create folder "helloWorld/" into `modulr/app/modules/`
