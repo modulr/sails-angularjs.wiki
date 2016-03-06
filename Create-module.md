@@ -1,7 +1,4 @@
-###Contents
-
-1. [Estructure](#estructure)
-2. [Create module](#create-module)
+1. [Create module](#create-module)
   - [Backend](#backend)
     - [Model](#model)
     - [Controller](#controller)
@@ -9,7 +6,7 @@
     - [Main](#main)
     - [Controller](#controller)
     - [View](#view)
-3. [Add module](#add-module)
+2. [Add module](#add-module)
 
 ##Estructure
 
