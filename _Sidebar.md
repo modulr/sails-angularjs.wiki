@@ -1,5 +1,6 @@
 - [[Home]]
 - [[Pre install]]
 - [[Install]]
+- [[Configuration]]
 - [[Estructure]]
 - [[How to create module]]
