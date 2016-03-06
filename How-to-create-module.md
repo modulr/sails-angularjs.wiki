@@ -8,13 +8,6 @@
     - [View](#view)
 2. [Add module](#add-module)
 
-##Estructure
-
-```
-modulr/
-├── api/  ->  is Backend (API Restful) with Sailsjs
-└── app/  ->  is Frontend (SPA) with Angularjs
-```
 
 ##Create Module
 
