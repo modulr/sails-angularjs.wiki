@@ -1,15 +1,11 @@
-1. [Create module](#create-module)
-  - [Backend](#backend)
-    - [Model](#model)
-    - [Controller](#controller)
-  - [Frontend](#frontend)
-    - [Main](#main)
-    - [Controller](#controller)
-    - [View](#view)
-2. [Add module](#add-module)
+- [Backend](#backend)
+  - [Model](#model)
+  - [Controller](#controller)
+- [Frontend](#frontend)
+  - [Main](#main)
+  - [Controller](#controller)
+  - [View](#view)
 
-
-##Create Module
 
 ###Backend
 
@@ -140,7 +136,3 @@ You need create view file "hello.html" in `modulr/app/modules/helloWorld/views/`
 
 </div><!-- /.page -->
 ```
-
-##Add module
-
-
