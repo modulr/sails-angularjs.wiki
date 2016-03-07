@@ -9,7 +9,7 @@
 ###Server
 
 - [Node.js](https://nodejs.org/en/) v4.3.1 LTS
-- [NPM](https://www.npmjs.com/) v2.14.12
+- [npm](https://www.npmjs.com/) v2.14.12
 - [MongoDB](https://www.mongodb.org/) v3.2.3
 - [Grunt](http://gruntjs.com/) v0.4.5
 - [Bower](http://bower.io/) v1.7.7
