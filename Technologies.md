@@ -20,6 +20,20 @@
 
 ###Backend
 
+- [bcrypt](https://github.com/ncb000gt/node.bcrypt.js)
+- [glob](https://github.com/isaacs/node-glob)
+- [jsonwebtoken](https://github.com/auth0/node-jsonwebtoken)
+- [lodash](https://github.com/lodash/lodash)
+- [lwip](https://github.com/EyalAr/lwip)
+- [moment](https://github.com/moment/moment)
+- [passport](https://github.com/jaredhanson/passport)
+- [passport-local](https://github.com/jaredhanson/passport-local)
+- [rand-token](https://github.com/sehrope/node-rand-token)
+- [sails-hook-apianalytics](https://github.com/mikermcneil/sails-hook-apianalytics)
+- [sails-hook-email](https://github.com/balderdashy/sails-hook-email)
+- [sails-mongo](https://github.com/balderdashy/sails-mongo)
+- [ua-parser](https://github.com/tobie/ua-parser)
+
 
 ###Frontend
 
