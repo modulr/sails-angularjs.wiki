@@ -13,13 +13,11 @@
 - [MongoDB](https://www.mongodb.org/) v3.2.3
 - [Grunt](http://gruntjs.com/) v0.4.5
 - [Bower](http://bower.io/) v1.7.7
-- [Sails](http://sailsjs.org/) v0.12.1
-- [Angular](https://angularjs.org/) v1.4.5
-- [Bootstrap](http://getbootstrap.com/) v3.3.5
 - [Git](https://git-scm.com/) v1.9.1
 
 ###Backend
 
+- [Sails](http://sailsjs.org/) v0.12.1
 - [bcrypt](https://github.com/ncb000gt/node.bcrypt.js)
 - [glob](https://github.com/isaacs/node-glob)
 - [jsonwebtoken](https://github.com/auth0/node-jsonwebtoken)
@@ -37,6 +35,8 @@
 
 ###Frontend
 
+- [Angular](https://angularjs.org/) v1.4.5
+- [Bootstrap](http://getbootstrap.com/) v3.3.5
 - [Angular Chart](http://jtblin.github.io/angular-chart.js)
 - [Angular Moment](https://github.com/urish/angular-moment)
 - [Angular Translate](https://angular-translate.github.io/)
