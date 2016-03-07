@@ -117,7 +117,7 @@ You need create folder "views/" into `modulr/app/modules/helloWorld/`
 You need create view file "hello.html" in `modulr/app/modules/helloWorld/views/`
 
 ```html
-// modulr/app/modules/helloWorld/views/hello.html
+<!-- modulr/app/modules/helloWorld/views/hello.html -->
 
 <div class="page">
 
