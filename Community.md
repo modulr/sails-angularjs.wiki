@@ -1,0 +1,2 @@
+- Join [the official Slack room](https://modulr.slack.com/).
+- Implementation help may be found at Stack Overflow (tagged [`modulr`](http://stackoverflow.com/questions/tagged/modulr)).
