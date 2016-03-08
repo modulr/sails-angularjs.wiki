@@ -29,4 +29,4 @@ Services
 - [[Errors]]
 
 Tutorials
-  - [[How to create module]]
+  - [[How to create a module]]
