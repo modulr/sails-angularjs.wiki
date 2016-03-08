@@ -7,11 +7,10 @@
   - [View](#view)
   - [Add](#add)
 
-##Create
 
-####Backend
+###Backend
 
-######Model
+#####Model
 
 You need create model file "hello.js" in `modulr/api/api/models/`
 
@@ -39,7 +38,7 @@ module.exports = _.merge(_.cloneDeep(require('./base')), {
 See more in [Sails models](http://sailsjs.org/documentation/concepts/models-and-orm)
 
 
-####Controller
+#####Controller
 
 You need create controllers file "helloController.js" in modulr/api/api/controllers/
 
@@ -59,7 +58,7 @@ module.exports = {
 See more in [Sails controllers](http://sailsjs.org/documentation/concepts/controllers)
 
 
-####Frontend
+###Frontend
 
 #####Main
 
