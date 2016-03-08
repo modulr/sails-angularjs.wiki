@@ -5,7 +5,6 @@ Start
 - [[Technologies]]
 - [[Estructure]]
 - [[How to contribute]]
-- [[Community]]
 
 Setup
 - [[Pre install]]
