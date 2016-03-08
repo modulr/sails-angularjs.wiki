@@ -22,13 +22,9 @@ var _ = require('lodash');
 module.exports = _.merge(_.cloneDeep(require('./base')), {
 
   attributes: {
-    name: {
+    greeting: {
       type:'string',
-      defaultsTo: null
-    },
-    lastName: {
-      type:'string',
-      defaultsTo: null
+      defaultsTo: "Hola mundo"
     }
   }
 
@@ -47,9 +43,12 @@ You need create controllers file "helloController.js" in modulr/api/api/controll
 
 module.exports = {
 
-  hi: function(req, res, cb)
+  find: function(req, res, cb)
   {
-    res.json({hola: mundo});
+    sails.models.hello.find().exec(function(err, greeting){
+      if(err) return cb(err);
+      res.json(greeting);
+    });
   }
 
 };
@@ -105,9 +104,18 @@ You need create controller file "helloController.js" in `modulr/app/modules/hell
   .module('helloWorld')
   .controller('HelloCtrl', ['$scope', function($scope){
 
+    $scope.greetings = [];
+
     // Events
 
     // Methods
+    function getGreetings()
+    {
+      restFulService.get('hello')
+      .then(function(response){
+        $scope.greetings = response;
+      });
+    }
 
     // Watch
     
@@ -134,7 +142,7 @@ You need create view file "hello.html" in `modulr/app/modules/helloWorld/views/`
         <h3 class="panel-title">Hello World</h3>
       </div><!-- /.panel-heading -->
       <div class="panel-body">
-        ...
+        {{greetings}}
       </div><!-- /.panel-body -->
     </div><!-- /.panel-->
   </div><!-- /.col -->
