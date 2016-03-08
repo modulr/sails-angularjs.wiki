@@ -72,7 +72,7 @@ Before create main file "hello.js" in `modulr/app/modules/helloWorld/`
   'use strict';
 
   angular
-  .module('modules.hello', [])
+  .module('helloWorld', [])
   .config(['$stateProvider', function($stateProvider){
    
     // Create routes
@@ -100,7 +100,7 @@ You need create controller file "helloController.js" in `modulr/app/modules/hell
   'use strict';
 
   angular
-  .module('modules.hello')
+  .module('helloWorld')
   .controller('HelloCtrl', ['$scope', function($scope){
 
     // Events
