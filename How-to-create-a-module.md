@@ -104,16 +104,16 @@ You need create controller file "helloController.js" in `modulr/app/modules/hell
   .module('helloWorld')
   .controller('HelloCtrl', ['$scope', function($scope){
 
-    $scope.greetings = [];
+    $scope.greeting = [];
 
     // Events
 
     // Methods
-    function getGreetings()
+    function getGreeting()
     {
       restFulService.get('hello')
       .then(function(response){
-        $scope.greetings = response;
+        $scope.greeting = response[0];
       });
     }
 
@@ -142,7 +142,7 @@ You need create view file "hello.html" in `modulr/app/modules/helloWorld/views/`
         <h3 class="panel-title">Hello World</h3>
       </div><!-- /.panel-heading -->
       <div class="panel-body">
-        {{greetings}}
+        {{greeting}}
       </div><!-- /.panel-body -->
     </div><!-- /.panel-->
   </div><!-- /.col -->
