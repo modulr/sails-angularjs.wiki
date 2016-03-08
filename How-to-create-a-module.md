@@ -118,6 +118,7 @@ You need create controller file "helloController.js" in `modulr/app/modules/hell
     }
 
     // Watch
+    getGreeting();
     
   }]);
 
