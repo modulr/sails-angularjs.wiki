@@ -11,9 +11,16 @@ modulr/
 ```
 modulr/
 └── api/
-   └── api/
+   ├── api/
       ├── controllers/
-      └── models/
+      ├── models/
+      └── services/
+   ├── config/
+      ├── env/
+      └── locales/
+   ├── seeds/
+   └── views/
+      └── emailTemplates/
 ```
 
 ####Frontend
@@ -21,9 +28,9 @@ modulr/
 ```
 modulr/
 └── app/
-   └── modules/
-      └── helloWorld/
-         ├── controllers/
-         ├── views/
-         └── main.js
+   ├── config/
+   ├── locales/
+   ├── modules/
+   ├── storage/
+   └── styles/
 ```
