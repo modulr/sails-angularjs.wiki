@@ -102,7 +102,7 @@ You need create controller file "helloController.js" in `modulr/app/modules/hell
 
   angular
   .module('helloWorld')
-  .controller('HelloCtrl', ['$scope', function($scope){
+  .controller('HelloCtrl', ['$scope', 'restFulService', function($scope, restFulService){
 
     $scope.greeting = [];
 
@@ -168,4 +168,11 @@ You need add module "helloWorld" in `modulr/app/modules/modules.js`
   ]);
 
 }());
+```
+
+You need add scripts files in `modulr/app/index.html`
+
+```html
+<script src="modules/helloWorld/hello.js"></script>
+<script src="modules/helloWorld/controllers/helloController.js"></script>
 ```
