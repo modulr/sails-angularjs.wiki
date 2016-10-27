@@ -28,5 +28,13 @@ Services
 - [[Validate]]
 - [[Errors]]
 
+Helpers (FrontEnd)
+- [[restFul]]
+- [[events]]
+- [[comments]]
+- [[files]]
+- [[checkbox]]
+- [[tooltip]]
+
 Tutorials
   - [[How to create a module]]
