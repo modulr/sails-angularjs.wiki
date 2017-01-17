@@ -28,9 +28,11 @@ modulr/
 ```
 modulr/
 └── app/
-   ├── config/
-   ├── locales/
-   ├── modules/
-   ├── storage/
-   └── styles/
+   ├── app/
+      ├── helpers/
+      ├── modules/
+      └── sass/
+   └── config/
+      ├── env/
+      └── locales/
 ```
