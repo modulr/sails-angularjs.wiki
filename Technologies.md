@@ -11,7 +11,7 @@
 - [Node.js](https://nodejs.org/en/) v4.3.1 LTS
 - [npm](https://www.npmjs.com/) v2.14.12
 - [MongoDB](https://www.mongodb.org/) v3.2.3
-- [Grunt](http://gruntjs.com/) v0.4.5
+- [Gulp](http://gulpjs.com/) v3.9.1
 - [Bower](http://bower.io/) v1.7.7
 - [Git](https://git-scm.com/) v1.9.1
 
@@ -51,3 +51,4 @@
 - [ngTasty](http://zizzamia.com/ng-tasty/)
 - [password-generator](https://github.com/bermi/password-generator)
 - [Smoke](http://alfredobarron.github.io/smoke/#/)
+- [Chart.js](http://www.chartjs.org)
