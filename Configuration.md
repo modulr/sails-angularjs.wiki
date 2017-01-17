@@ -1,6 +1,3 @@
-#### Configure enviroment files
-
-
 ######1. Configure enviroment Backend
 ```
 ~/modulr/api/config/env$ mv development.example.js development.js
