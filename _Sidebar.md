@@ -2,7 +2,4 @@
 
 - [[Home]]
 - [[Getting Started]]
-- [[Technologies]]
-- [[Estructure]]
-- [[How to contribute]]
 - [[Hello World]]
