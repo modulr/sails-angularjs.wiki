@@ -23,5 +23,5 @@ $ git clone https://github.com/modulr/modulr.git
 ```
 - Prefix the choice with ! to persist it to bower.json
 - ? Answer
-- 5) angular#~1.4.5 which resolved to 1.4.9 and is required by modulr
+- angular#~1.5.0 which resolved to 1.5.8 and is required by modulr-app
 ```
