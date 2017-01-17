@@ -50,10 +50,10 @@ $ sudo apt-get install -y nodejs
 $ sudo npm install -g bower
 ```
 
-######8. Install Grunt
+######8. Install Gulp
 
 ```
-$ sudo npm install -g grunt-cli
+$ sudo npm install -g gulp-cli
 ```
 
 ######9. Install Sails
