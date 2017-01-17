@@ -4,7 +4,7 @@ The Base for Developing any Project
 
 Before you start take a look at [http://www.modulr.io](http://www.modulr.io)
 
-[Demo](http://ec2-52-90-181-247.compute-1.amazonaws.com:3000/)
+[Demo](http://demo.modulr.io:3000/)
 
 
 ## Table of Contents
@@ -33,7 +33,6 @@ Download modulr or clone the repository:
 
 - [@Alfredobarronc](https://twitter.com/alfredobarronc)
 - [@mostrosonido](https://twitter.com/mostrosonido)
-- [@egarmorales](https://twitter.com/egarmorales)
 
 ##License
-The [MIT©](https://github.com/modulr/modulr/blob/master/LICENSE) License 2016 - Modulr.
+The [MIT©](https://github.com/modulr/modulr/blob/master/LICENSE) License 2017 - Modulr.
