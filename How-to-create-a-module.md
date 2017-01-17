@@ -12,7 +12,7 @@
 
 #####Model
 
-You need create model file "hello.js" in `modulr/api/api/models/`
+You need create model file `modulr/api/api/models/hello.js`
 
 ```js
 // modulr/api/api/models/hello.js
@@ -36,7 +36,7 @@ See more in [Sails models](http://sailsjs.org/documentation/concepts/models-and-
 
 #####Controller
 
-You need create controllers file "helloController.js" in modulr/api/api/controllers/
+You need create controllers file `modulr/api/api/controllers/helloController.js`
 
 ```js
 // modulr/api/api/controllers/helloController.js
@@ -128,9 +128,9 @@ You need create controller file `helloController.js`
 
 #####View
 
-You need create folder "modulr/app/app/modules/helloWorld/views/"
+You need create folder `modulr/app/app/modules/helloWorld/views/`
 
-You need create view file 'hello.html`
+You need create view file `hello.html`
 
 ```html
 <!-- modulr/app/app/modules/helloWorld/views/hello.html -->
