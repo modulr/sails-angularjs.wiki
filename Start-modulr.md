@@ -19,9 +19,3 @@ $ mongod
 ######3. Finaly step
 
 *Go to [http://localhost:3000](http://localhost:3000) in you browser.*
-
->_Login credentials_
-
-*username:* demo
-
-*password:* 123456
