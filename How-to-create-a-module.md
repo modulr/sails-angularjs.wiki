@@ -61,12 +61,12 @@ See more in [Sails controllers](http://sailsjs.org/documentation/concepts/contro
 
 #####Main
 
-You need create folder "helloWorld/" into `modulr/app/modules/`
+You need create folder `modulr/app/app/modules/helloWorld/`
 
-Before create main file "hello.js" in `modulr/app/modules/helloWorld/`
+After create main file `hello.module.js`
 
 ```js
-// modulr/app/modules/helloWorld/hello.js
+// modulr/app/app/modules/helloWorld/hello.module.js
 
 (function(){
   'use strict';
@@ -74,12 +74,13 @@ Before create main file "hello.js" in `modulr/app/modules/helloWorld/`
   angular
   .module('helloWorld', [])
   .config(['$stateProvider', function($stateProvider){
-   
+
     // Create routes
     $stateProvider
-    .state('layout.hello', {
+    .state('hello', {
+      parent: 'layout',
       url: '/hello',
-      templateUrl: 'modules/helloWorld/views/hello.html',
+      templateUrl: 'app/modules/helloWorld/hello.html',
       controller: 'HelloCtrl'
     });
 
@@ -90,12 +91,12 @@ Before create main file "hello.js" in `modulr/app/modules/helloWorld/`
 
 #####Controller
 
-You need create folder "controllers/" into `modulr/app/modules/helloWorld/`
+You need create folder `modulr/app/app/modules/helloWorld/controllers/`
 
-You need create controller file "helloController.js" in `modulr/app/modules/helloWorld/controllers/`
+You need create controller file `helloController.js`
 
 ```js
-// modulr/app/modules/helloWorld/controllers/helloController.js
+// modulr/app/app/modules/helloWorld/controllers/helloController.js
 
 (function(){
   'use strict';
@@ -127,12 +128,12 @@ You need create controller file "helloController.js" in `modulr/app/modules/hell
 
 #####View
 
-You need create folder "views/" into `modulr/app/modules/helloWorld/`
+You need create folder "modulr/app/app/modules/helloWorld/views/"
 
-You need create view file "hello.html" in `modulr/app/modules/helloWorld/views/`
+You need create view file 'hello.html`
 
 ```html
-<!-- modulr/app/modules/helloWorld/views/hello.html -->
+<!-- modulr/app/app/modules/helloWorld/views/hello.html -->
 
 <div class="page">
 
@@ -154,25 +155,19 @@ You need create view file "hello.html" in `modulr/app/modules/helloWorld/views/`
 
 #####Add
 
-You need add module "helloWorld" in `modulr/app/modules/modules.js`
+You need add module `helloWorld` in `modulr/app/app/app.js`
 
 ```js
-// modulr/app/modules/modules.js
+// modulr/app/app/app.js
 
 (function(){
   'use strict';
 
-  angular.module('modulr.modules', [
-    'dashboard',
-    'helloWorld'
+  angular
+  .module('modulr', [
+    // Modules
+    'helloWorld',
   ]);
 
 }());
-```
-
-You need add scripts files in `modulr/app/index.html`
-
-```html
-<script src="modules/helloWorld/hello.js"></script>
-<script src="modules/helloWorld/controllers/helloController.js"></script>
 ```
