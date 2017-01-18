@@ -75,8 +75,6 @@ $ sudo npm -g install sails
 ```
 
 
-
-
 #### Linux CentOS based
 
 ###### 1. Update OS
@@ -98,7 +96,7 @@ $ python --version
 Python 2.7.5
 ```
 
-If it is not Python 2.7, you should check if python2.7 exists under /usr/bin/ and make a symbolic link to it. 
+> If it is not Python 2.7, you should check if python2.7 exists under /usr/bin/ and make a symbolic link to it. 
 
 ###### 4. Install git (it may be already installed on step 1)
 
@@ -108,7 +106,7 @@ $ sudo yum install git
 
 ###### 5. Install MongoDB
 
-Create a /etc/yum.repos.d/mongodb-org-3.2.repo file with the following content
+> Create a /etc/yum.repos.d/mongodb-org-3.2.repo file with the following content
 
 ```
 [mongodb-org-3.2]
@@ -119,7 +117,7 @@ enabled=1
 gpgkey=https://www.mongodb.org/static/pgp/server-3.2.asc
 ```
 
-then install it with
+> then install it with
 
 ```
 $ sudo yum install -y mongodb-org
@@ -151,7 +149,6 @@ $ sudo npm -g install sails
 ```
 
 
-
 ## Install
 
 ###### 1. Clone the modulr repository
@@ -165,33 +162,6 @@ $ git clone https://github.com/modulr/modulr.git
 modulr/
 ├── api/ -> Backend (API Restful) with Sailsjs
 └── app/ -> Frontend (SPA) with Angularjs
-```
-*Backend*
-```
-modulr/
-└── api/
-   ├── api/
-      ├── controllers/
-      ├── models/
-      └── services/
-   ├── config/
-      ├── env/
-      └── locales/
-   ├── seeds/
-   └── views/
-      └── emailTemplates/
-```
-*Frontend*
-```
-modulr/
-└── app/
-   ├── app/
-      ├── helpers/
-      ├── modules/
-      └── sass/
-   └── config/
-      ├── env/
-      └── locales/
 ```
 
 
@@ -218,11 +188,9 @@ modulr/
 ```
 
 
+## Configure
 
-
-##Configure
-
-####Configure enviroment files
+> Configure enviroment files
 
 ```
 ~/modulr/api/config/env$ mv development.example.js development.js
@@ -230,9 +198,7 @@ modulr/
 ```
 
 
-
-
-##Start modulr
+## Start modulr
 
 > First check mongo is runing, if is not you can started with:
 
@@ -240,18 +206,18 @@ modulr/
 $ mongod
 ```
 
-######1. Start sails
+###### 1. Start sails
 
 ```
 ~/modulr/api$ sails lift
 ```
 
-######2. Start web server
+###### 2. Start web server
 
 ```
 ~/modulr/app$ gulp
 ```
 
-######3. Finaly step
+###### 3. Finaly step
 
 *Go to [http://localhost:3000](http://localhost:3000) in you browser.*
