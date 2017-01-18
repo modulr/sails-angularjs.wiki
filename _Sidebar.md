@@ -3,3 +3,5 @@
 - [[Home]]
 - [[Getting Started]]
 - [[Hello World]]
+- [[How it Works]]
+- [[How it Use]]
